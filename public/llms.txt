@@ -1,0 +1,12 @@
+# Mosunmola Cooperative Multipurpose Society
+
+> Modern cooperative savings, low-interest member loans, agro & real estate co-ownership, and digital member ID card verification.
+
+## Summary
+Mosunmola Cooperative Multipurpose Society empowers members with transparent target thrift savings, accessible low-interest member loans, collective asset ownership in agriculture and real estate, and instant digital ID verification through an installable Progressive Web App.
+
+## Primary URLs
+- [Home](https://mosunmolacoop.vercel.app/): Overview of cooperative membership benefits, target thrift savings, loans, and asset co-ownership.
+
+## Technical Details
+- Stack: React, TypeScript, Vite, Tailwind CSS, PWA Service Worker.

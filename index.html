@@ -20,12 +20,15 @@
     })();
   </script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="canonical" href="https://mosunmolacoop.vercel.app/" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Mosunmola Cooperative Multipurpose Society | Wealth, Savings & Investments</title>
+  <title>Mosunmola Cooperative Multipurpose Society | Wealth, Savings &amp; Investments</title>
 
-  <!-- Meta Tags & SEO -->
   <meta name="description"
-    content="Mosunmola Cooperative Multipurpose Society empowers members with high-yield target thrift savings, zero-collateral member loans, agro/real estate asset co-ownership, and digital ID card verification." />
+    content="Mosunmola Cooperative Multipurpose Society empowers members with high-yield target thrift savings, low-interest member loans, agro &amp; real estate asset co-ownership, and digital ID card verification." />
+  <meta name="keywords"
+    content="Mosunmola Cooperative, cooperative multipurpose society Nigeria, thrift savings, member loans, real estate co-ownership, agro investment, digital ID verification" />
+  <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#000000" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -33,14 +36,34 @@
 
   <!-- OpenGraph / Social -->
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mosunmolacoop.vercel.app/" />
+  <meta property="og:site_name" content="Mosunmola Cooperative" />
+  <meta property="og:locale" content="en_NG" />
   <meta property="og:title" content="Mosunmola Cooperative Multipurpose Society" />
   <meta property="og:description"
     content="Modern financial empowerment: Target Savings, Low-interest Loans, Real Estate Co-ownership, and Digital ID." />
-  <meta property="og:image" content="/icons/icon.svg" />
+  <meta property="og:image" content="https://mosunmolacoop.vercel.app/og-image.svg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mosunmola Cooperative Multipurpose Society" />
+  <meta name="twitter:description"
+    content="Target thrift savings, low-interest member loans, agro/real estate investments, and digital member ID." />
+  <meta name="twitter:image" content="https://mosunmolacoop.vercel.app/og-image.svg" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Mosunmola Cooperative Multipurpose Society",
+      "url": "https://mosunmolacoop.vercel.app/",
+      "logo": "https://mosunmolacoop.vercel.app/favicon.svg",
+      "description": "Empowering members through target thrift savings, low-interest loans, and shared agro/real estate investments."
+    }
+  </script>
 
   <!-- Web App Manifest -->
   <link rel="manifest" href="/manifest.json" />
-  <link rel="apple-touch-icon" href="/icons/icon.svg" />
+  <link rel="apple-touch-icon" href="/favicon.svg" />
 
   <!-- Google Fonts: Plus Jakarta Sans & Outfit -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -54,7 +77,6 @@
   <div id="root"></div>
   <script type="module" src="/src/main.tsx"></script>
   <script>
-    // Register Service Worker for PWA
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
         navigator.serviceWorker.register('/sw.js').then(

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050507" />
+      <stop offset="60%" stop-color="#062c1f" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect x="72" y="68" width="60" height="60" rx="16" fill="#10b981" />
+  <text x="102" y="109" text-anchor="middle" fill="#000000" font-family="sans-serif" font-size="28" font-weight="900">MC</text>
+  <text x="152" y="106" fill="#ffffff" font-family="sans-serif" font-size="30" font-weight="800">Mosunmola Cooperative</text>
+  <text x="72" y="255" fill="#ffffff" font-family="sans-serif" font-size="56" font-weight="800">Wealth, Savings &amp;</text>
+  <text x="72" y="325" fill="#34d399" font-family="sans-serif" font-size="56" font-weight="800">Shared Investments.</text>
+  <text x="72" y="408" fill="#cbd5e1" font-family="sans-serif" font-size="26">Target thrift savings, low-interest member loans, agro &amp; real estate</text>
+  <text x="72" y="447" fill="#cbd5e1" font-family="sans-serif" font-size="26">co-ownership, and instant digital member ID verification.</text>
+  <text x="72" y="555" fill="#6ee7b7" font-family="sans-serif" font-size="20" font-weight="600">mosunmolacoop.vercel.app</text>
+</svg>
